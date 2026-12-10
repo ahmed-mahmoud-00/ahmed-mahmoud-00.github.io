@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ahmed Mahmoud | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&family=Reem+Kufi:wght@600;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F5F7FA; --text:#1C2333; --muted:#5B6578; --line:#D9DEE7;
+  --accent:#0E7C7B; --code-bg:#1C2333; --code-text:#E6EAF2;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#121826; --text:#E6EAF2; --muted:#9AA4B8; --line:#2A3347;
+    --accent:#3CC2BF; --code-bg:#0B1020; --code-text:#E6EAF2;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#121826; --text:#E6EAF2; --muted:#9AA4B8; --line:#2A3347;
+  --accent:#3CC2BF; --code-bg:#0B1020; --code-text:#E6EAF2;
+}
+,::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif;
+  font-size:1.05rem; line-height:1.8;
+}
+main{max-width:44rem; margin:0 auto; padding:3rem 1.25rem 4rem}
+h1,h2{font-family:"Reem Kufi","IBM Plex Sans Arabic",sans-serif; line-height:1.3}
+h1{font-size:clamp(2.2rem,8vw,3.4rem); margin:0 0 .5rem}
+h2{font-size:1.5rem; margin:0 0 .75rem; color:var(--accent)}
+.lead{color:var(--muted); margin:0 0 2rem}
+pre{
+  direction:ltr; text-align:left; overflow-x:auto;
+  background:var(--code-bg); color:var(--code-text);
+  font-family:"JetBrains Mono",Consolas,monospace; font-size:.9rem;
+  line-height:1.6; padding:1.25rem; border-radius:12px; margin:0;
+}
+.k{color:#7FD1CF} .s{color:#F2C879} .c{color:#8A94A8}
+section{padding:2.5rem 0; border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+ul{padding:0 1.2rem 0 0; margin:0}
+.skills{display:flex; flex-wrap:wrap; gap:.5rem; list-style:none; padding:0}
+.skills li{border:1px solid var(--line); border-radius:999px; padding:.2rem .9rem}
+.project{margin-bottom:1.5rem}
+.project h3{margin:0; font-size:1.1rem}
+.project p{margin:.25rem 0 0; color:var(--muted)}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
+footer{text-align:center; color:var(--muted); font-size:.9rem}
+</style>
+
+</head>
+<body>
+<main>
+  <header>
+    <img src="me.jpg" alt= "Ahmed Mahmoud" style="width:150px; height:150px; border-radius: 50%; object-position: 50% 15%; display: block; margin: 1rem;">
+    <h1>Ahmed Mahmoud</h1>
+    <p class="lead">طالب سنة أولى حاسبات ومعلومات في جامعة الصالحية الجديدة، بتعلم Java وببني أول مشاريعي.</p>
+<pre><span class="k">public class</span> Ahmed {
+  String major = <span class="s">"Computer Science"</span>;
+  int year = 1;
+  String[] learning = { <span class="s">"Java"</span>, <span class="s">"HTML"</span>, <span class="s">"CSS"</span> };
+  <span class="c">// still compiling...</span>
+}</pre>
+  </header>
+
+  <section id="about">
+    <h2>عني</h2>
+    <p>اكتب هنا جملتين عن نفسك: إيه اللي شدك للبرمجة، وإيه اللي نفسك توصله السنة دي.</p>
+  </section>
+
+  <section id="skills">
+    <h2>المهارات</h2>
+    <ul class="skills">
+      <li>Java</li><li>OOP</li><li>HTML</li><li>CSS</li><li>Git</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>المشاريع</h2>
+    <div class="project">
+      <h3>آلة حاسبة بـ Java</h3>
+      <p>برنامج console بيعمل العمليات الحسابية الأساسية. <a href="#">الكود على GitHub</a></p>
+    </div>
+    <div class="project">
+      <h3>الموقع ده</h3>
+      <p>أول موقع ليا، معمول بـ HTML وCSS ومرفوع على GitHub Pages.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>تواصل معايا</h2>
+    <ul>
+      <li>الإيميل: <a href="mailto:you@example.com">you@example.com</a></li>
+      <li>GitHub: <a href="https://github.com/">github.com/username</a></li>
+      <li>LinkedIn: <a href="https://linkedin.com/">linkedin.com/in/username</a></li>
+    </ul>
+  </section>
+
+  <footer>© 2026 Ahmed Mahmoud</footer>
+</main>
+</body>
+</html>
